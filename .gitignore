@@ -1,1 +1,41 @@
+# Python virtual environment
+.venv/
+venv/
+env/
 
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Flask instance folder
+instance/
+
+# SQLite databases
+*.db
+*.sqlite3
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Test / coverage files
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Build / packaging files
+build/
+dist/
+*.egg-info/
